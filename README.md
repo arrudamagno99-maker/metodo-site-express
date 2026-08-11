@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Método Site Express — Página de Vendas
 
-## Getting Started
+Landing page oficial do produto **Método Site Express**, construída com Next.js 16 (App Router), TypeScript e Tailwind CSS v4. Copy, cores e tipografia seguem `09-Pagina-de-Vendas/`, `08-Comercial/` e `01-Identidade-do-Produto/Identidade-Visual-Final.md` na raiz do projeto Método Site Express.
 
-First, run the development server:
+## Rodar localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build de produção
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Estrutura
 
-To learn more about Next.js, take a look at the following resources:
+- `app/page.tsx` — monta as seções da landing page, na ordem definida em `Estrutura-Visual.md`.
+- `components/` — um componente por seção (Hero, Problema, Preço, FAQ etc.).
+- `app/icon.tsx`, `app/apple-icon.tsx`, `app/opengraph-image.tsx` — favicon e imagem de compartilhamento, gerados a partir da paleta oficial da marca.
+- `public/` — capa do e-book e logotipo final (`14-Producao-Final/Assets/`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pendência conhecida
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Todos os botões de CTA apontam para `#checkout` (placeholder). Substituir pelo link real de checkout da Kiwify assim que disponível — buscar e substituir `href="#checkout"` em `components/`.
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Criar um repositório no GitHub e enviar o conteúdo desta pasta (`17-Pagina-Vendas-Web/`) como raiz do repositório.
+2. Importar o repositório na [Vercel](https://vercel.com/new) — o framework Next.js é detectado automaticamente, sem configuração adicional.
+3. Após o primeiro deploy, atualizar `metadataBase` em `app/layout.tsx` com o domínio final (hoje aponta para um domínio placeholder da Vercel).
+4. Substituir os links `#checkout` pelo link real de checkout antes de divulgar a página.
