@@ -17,7 +17,10 @@ export default function Price() {
           (prompts, comandos e modelos).
         </p>
         <div className="mt-8">
-          <CtaButton href="#checkout" variant="primary-on-dark">
+          <CtaButton
+            href="https://pay.kiwify.com.br/R7a3uqa"
+            variant="primary-on-dark"
+          >
             Quero o Método Site Express — R$ 47,00
           </CtaButton>
         </div>

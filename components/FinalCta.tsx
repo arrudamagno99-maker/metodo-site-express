@@ -18,7 +18,10 @@ export default function FinalCta() {
           Método completo, artefatos prontos, R$ 47,00 de investimento.
         </p>
         <div className="mt-8">
-          <CtaButton href="#checkout" variant="primary-on-dark">
+          <CtaButton
+            href="https://pay.kiwify.com.br/R7a3uqa"
+            variant="primary-on-dark"
+          >
             Sim, quero o Método Site Express
           </CtaButton>
         </div>

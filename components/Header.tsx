@@ -20,7 +20,7 @@ export default function Header() {
           </span>
         </div>
         <CtaButton
-          href="#checkout"
+          href="https://pay.kiwify.com.br/R7a3uqa"
           className="px-4 py-2.5 text-sm sm:px-6 sm:py-3 sm:text-base"
         >
           Quero o método

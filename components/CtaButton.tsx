@@ -12,7 +12,7 @@ const styles: Record<Variant, string> = {
 };
 
 export default function CtaButton({
-  href = "#checkout",
+  href = "https://pay.kiwify.com.br/R7a3uqa",
   children,
   variant = "primary",
   className = "",
@@ -25,6 +25,8 @@ export default function CtaButton({
   return (
     <a
       href={href}
+      target="_blank"
+      rel="noopener noreferrer"
       className={`inline-flex items-center justify-center rounded-full px-8 py-4 text-base font-semibold transition-colors duration-200 outline-offset-2 ${styles[variant]} ${className}`}
     >
       {children}
